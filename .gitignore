@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+
+.vscode/
+
+build/
+*.o
+*.so
+
+*.log
+basic_compiler.egg-info/
