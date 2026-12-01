@@ -11,4 +11,3 @@ build/
 *.so
 
 *.log
-basic_compiler.egg-info/

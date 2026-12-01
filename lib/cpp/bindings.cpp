@@ -12,7 +12,7 @@
 namespace py = pybind11;
 
 PYBIND11_MODULE(_C, m) {
-    m.doc() = "C++ bindings for basic_compiler";
+    m.doc() = "C++ bindings for Cpp_ML_library";
 
     m.def("generate_regression_problem", &generate_regression_problem,
           py::arg("n_instances"), py::arg("seed") = 0);

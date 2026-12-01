@@ -1,9 +1,9 @@
 import random
 
-from basic_compiler._C import NN, generate_regression_problem, test_model
-from basic_compiler.python.configs import ModelConfig, TrainingConfig
-from basic_compiler.python.data import split_dataset
-from basic_compiler.python.training import train
+from lib._C import NN, generate_regression_problem, test_model
+from lib.python.configs import ModelConfig, TrainingConfig
+from lib.python.data import split_dataset
+from lib.python.training import train
 
 if __name__ == "__main__":
     model_cfg, training_cfg = ModelConfig(), TrainingConfig()
